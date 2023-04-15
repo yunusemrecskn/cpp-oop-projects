@@ -1,0 +1,7 @@
+Private Inheritance
+
+Destructor - starting with the most-derived destructor and working back
+to the root 
+
+Static Keyword - a static data member is a variable that is associated with the class itself 
+rather than with any specific instance of the class.
